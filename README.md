@@ -38,6 +38,7 @@
 | [2235-add-two-integers](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2769-find-the-maximum-achievable-number](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/2769-find-the-maximum-achievable-number) |
 ## String
 |  |
 | ------- |
