@@ -17,6 +17,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1408-string-matching-in-an-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1408-string-matching-in-an-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
 | [1816-truncate-sentence](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1816-truncate-sentence) |
@@ -94,8 +95,13 @@
 | [0088-merge-sorted-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## String Matching
 |  |
 | ------- |
 | [1408-string-matching-in-an-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1408-string-matching-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
