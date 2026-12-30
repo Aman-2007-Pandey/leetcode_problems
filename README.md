@@ -13,6 +13,7 @@
 | [0217-contains-duplicate](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0485-max-consecutive-ones) |
+| [0724-find-pivot-index](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -68,6 +69,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1732-find-the-highest-altitude) |
 ## Bit Manipulation
