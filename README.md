@@ -10,6 +10,7 @@
 | [0066-plus-one](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0485-max-consecutive-ones) |
@@ -86,6 +87,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -93,12 +95,14 @@
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0217-contains-duplicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -114,5 +118,10 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
