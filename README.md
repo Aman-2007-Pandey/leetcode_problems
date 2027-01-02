@@ -17,6 +17,7 @@
 | [0724-find-pivot-index](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1408-string-matching-in-an-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1408-string-matching-in-an-array) |
@@ -105,6 +106,7 @@
 | [0169-majority-element](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## String Matching
@@ -119,9 +121,14 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0169-majority-element) |
+| [1051-height-checker](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/0169-majority-element) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Aman-2007-Pandey/leetcode_problems/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
